@@ -27,6 +27,6 @@ All facts live in `lib/content.js`. Server-rendered HTML (only the canvas is cli
 ## Files
 
 - `components/three/Scene.jsx` — street, facade shader, recycled instancing, camera rig, showroom + charger
-- `components/three/Scooter.jsx` — scooter built from its side profile, wheels, headlight
+- `components/three/Scooter.jsx` — scooter traced from a reference side profile (`docs/scooter-reference.png`, Ather 450X / iQube class): tapered nose with LED headlight, two-tone rear body, stepped seat, lathed tyres, twin-spoke alloys, telescopic fork, disc brake, hub motor
 - `lib/sim.js` — ride simulation (position, speed, energy) on the GSAP ticker, works without WebGL
 - `lib/range.js` — range and cost maths shared by the dashboard, planner, specs and llms.txt
